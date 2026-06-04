@@ -61,7 +61,7 @@ class BlockchainManager:
             self.rpc_url = "https://eth-sepolia.g.alchemy.com/v2/eBJicIGT5fCVstSsNDYNn"
             self.contract_address = "0x4daDCa8f7e34651F3670A702A3D41EB962bE0fd2"
             self.wallet = "0x2615F9daC89A9A21bf4B1496213e407977D81A86"
-            self.private_key = "f89ebaffcac96bd6bf9b1d7c99f129de65961433e54a4da0d8cc69b6e356d3a9"
+            self.private_key = "YOUR_PRIVATE_KEY"
             
             self.abi = [
                 {
